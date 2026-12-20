@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#E63946">
+  <title>Baby TOTO Picker</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Baby TOTO</h1>
+    <p class="subtitle">Press the big numbers! Pick 6 + 1 Additional for Singapore TOTO</p>
+  </header>
+
+  <div id="progress">
+    Selected: <span id="count">0</span>/7
+  </div>
+
+  <div id="grid" class="number-grid"></div>
+
+  <div id="selected-display" class="selected-display hidden">
+    <h2>Your Numbers!</h2>
+    <p style="margin-bottom:12px;font-size:1.1rem;color:#457B9D;">6 Main + <span style="color:#E76F51;font-weight:700;">Additional</span> (orange)</p>
+    <div id="numbers-list" class="numbers-list"></div>
+    <p class="saved-msg">Saved! ✓</p>
+    <button id="play-again" class="big-button">Play Again</button>
+  </div>
+
+  <section id="history-section">
+    <h3>Past Selections</h3>
+    <ul id="history-list"></ul>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
